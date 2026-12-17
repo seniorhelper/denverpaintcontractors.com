@@ -287,7 +287,7 @@
     var pe = $("#promo-eff");
     if (pe) {
       var sv = t.savings > 0 && R.promoOn;
-      pe.innerHTML = sv ? '25% off labor = <b>' + (t.savingsPct * 100).toFixed(1) + '% off this ' + esc(t.label) + ' total</b> (' + money(t.regular) + ' &rarr; ' + money(t.total) + ', saves ' + money(t.savings) + ')' : (R.promoOn && t.minimumApplied ? "The minimum project charge applies, so the promo does not lower this price." : "");
+      pe.innerHTML = sv ? 'Offer applied = <b>' + (t.savingsPct * 100).toFixed(1) + '% off this ' + esc(t.label) + ' total</b> (' + money(t.regular) + ' &rarr; ' + money(t.total) + ', saves ' + money(t.savings) + ')' : (R.promoOn && t.minimumApplied ? "The minimum project charge applies, so the promo does not lower this price." : "");
     }
     var w = $("#warns");
     if (w) w.innerHTML = R.warnings.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
