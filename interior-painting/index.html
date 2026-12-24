@@ -983,7 +983,7 @@ header.is-scrolled .brand-logo{width:180px!important}
         Object.keys(groups).forEach(function(k){fd.delete(k);fd.set(k,groups[k].join(', '));});
         return DPC.send(fd,f.getAttribute('data-subject'));
       }).then(function(state){
-        if(state==='blocked'){btn.textContent=label;btn.disabled=false;return;}
+        if(state==='blocked'){btn.textContent=label;btn.disabled=false;box.className='form-msg warn';box.textContent='Tap or click once in the form, then press send again.';return;}
         DPC.say(box,state);
         if(state==='ok'){f.reset();btn.textContent='Sent';}else{btn.textContent=label;btn.disabled=false;}
       });
