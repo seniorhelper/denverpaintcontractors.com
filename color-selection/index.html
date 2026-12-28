@@ -18,9 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="geo.region" content="US-CO">
 <meta name="geo.placename" content="Denver, Colorado">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=optional" rel="stylesheet">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/fonts/fonts.css">
 <meta name="theme-color" content="#ffffff">
 <style>
 :root{
@@ -448,7 +446,18 @@ a.pill:hover{border-color:var(--navy);background:var(--paper)}
     "PPG paint",
     "Behr paint"
    ],
-   "makesOffer": [{"@type": "Offer", "name": "$1,000 off interior painting", "description": "$1,000 off interior painting. Exceptions apply."}, {"@type": "Offer", "name": "$1,000 off exterior painting", "description": "$1,000 off exterior painting. Exceptions apply."}],
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "name": "$1,000 off interior painting",
+     "description": "$1,000 off interior painting. Exceptions apply."
+    },
+    {
+     "@type": "Offer",
+     "name": "$1,000 off exterior painting",
+     "description": "$1,000 off exterior painting. Exceptions apply."
+    }
+   ],
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Painting services in Denver, CO",
@@ -532,7 +541,7 @@ a.pill:hover{border-color:var(--navy);background:var(--paper)}
     }
    },
    "sameAs": [
-    "https://www.painterhotline.com"
+    "https://painterhotline.com"
    ]
   },
   {
@@ -614,8 +623,49 @@ a.pill:hover{border-color:var(--navy);background:var(--paper)}
       "@type": "Answer",
       "text": "Screen colors are approximations and monitors vary. Use them to narrow the direction, then look at a physical sample, ideally a large one on your own wall, before committing."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the paint visualizer free, and where does my photo go?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, it is free. The photo is processed in your browser and stays on your device unless you choose to attach the preview to an estimate request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How accurate are the colors in the visualizer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Treat them as a direction. Screens and cameras shift color, and Colorado sun changes how a color reads, so confirm your choice with a real sample on your own wall."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the visualizer on the outside of my house?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Use a straight-on photo in even light. Exterior pictures usually need more touch-up around windows, brick, plants and shadows than a plain interior wall does."
+     }
     }
    ]
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://denverpaintcontractors.com/color-selection/#visualizer",
+   "name": "Denver Paint Contractors Paint Color Visualizer",
+   "url": "https://denverpaintcontractors.com/color-selection/#visualizer",
+   "applicationCategory": "DesignApplication",
+   "operatingSystem": "Any (web browser)",
+   "browserRequirements": "Requires JavaScript",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "provider": {
+    "@id": "https://denverpaintcontractors.com/#business"
+   }
   }
  ]
 }
@@ -667,7 +717,7 @@ header.is-scrolled .brand-logo{width:180px!important}
     <a class="btn btn-primary head-cta" href="/contact/" data-estimate>Free estimate</a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer">Menu</button>
   </div>
-  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="/">Home</a><a class="sub" href="/residential-painting/">Residential painting</a><a class="sub" href="/interior-painting/">Interior painting</a><a class="sub" href="/drywall-repair-denver/">Drywall &amp; ceiling repair</a><a class="sub" href="/exterior-painting/">Exterior painting</a><a class="sub" href="/stucco-painting-denver/">Stucco painting</a><a class="sub" href="/cabinet-painting/">Cabinet painting</a><a class="sub" href="/deck-staining/">Deck &amp; fence staining</a><a class="sub" href="/commercial-painting/">Commercial painting</a><a class="sub" href="/hoa-repainting-denver/">HOA community repaints</a><a class="sub" href="/painting-cost-denver/">Denver painting costs</a><a class="sub" href="/denver-interior-painting-cost/">Interior painting cost</a><a class="sub" href="/front-range-paint-weather-planner/">Paint weather planner</a><a class="sub" href="/cost-of-waiting/">Paint now or wait? calculator</a><a class="sub" href="/denver-painting-data/">Denver painting data</a><a class="sub" href="/hoa-paint-approval/">HOA color approval</a><a class="sub" href="/how-to-hire-a-painter-denver/">How to hire a painter</a><a class="sub" href="/paint-brands/">Paint brands we use</a><a class="sub" href="/color-selection/">Color selection &amp; swatches</a><a class="sub" href="/blog/">Painting guides</a><a class="sub" href="/warranty/">5-year warranty</a><a class="sub" href="/gallery/">Project gallery</a><a href="/service-areas/">Service areas</a><a href="/why-choose-us/">Why us</a><a href="/discounts/">$1,000 off</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/contact/" data-estimate style="color:var(--red)">Get my free estimate</a></nav>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="/">Home</a><a class="sub" href="/residential-painting/">Residential painting</a><a class="sub" href="/interior-painting/">Interior painting</a><a class="sub" href="/drywall-repair-denver/">Drywall &amp; ceiling repair</a><a class="sub" href="/exterior-painting/">Exterior painting</a><a class="sub" href="/stucco-painting-denver/">Stucco painting</a><a class="sub" href="/cabinet-painting/">Cabinet painting</a><a class="sub" href="/deck-staining/">Deck &amp; fence staining</a><a class="sub" href="/commercial-painting/">Commercial painting</a><a class="sub" href="/hoa-repainting-denver/">HOA community repaints</a><a class="sub" href="/painting-cost-denver/">Denver painting costs</a><a class="sub" href="/denver-interior-painting-cost/">Interior painting cost</a><a class="sub" href="/front-range-paint-weather-planner/">Paint weather planner</a><a class="sub" href="/cost-of-waiting/">Paint now or wait? calculator</a><a class="sub" href="/denver-painting-data/">Denver painting data</a><a class="sub" href="/hoa-paint-approval/">HOA color approval</a><a class="sub" href="/how-to-hire-a-painter-denver/">How to hire a painter</a><a class="sub" href="/paint-brands/">Paint brands we use</a><a class="sub" href="/color-selection/">Color selection &amp; swatches</a><a class="sub" href="/color-selection/#visualizer">Paint color visualizer</a><a class="sub" href="/blog/">Painting guides</a><a class="sub" href="/warranty/">5-year warranty</a><a class="sub" href="/gallery/">Project gallery</a><a href="/service-areas/">Service areas</a><a href="/why-choose-us/">Why us</a><a href="/discounts/">$1,000 off</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/contact/" data-estimate style="color:var(--red)">Get my free estimate</a></nav>
 </header><nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><ol><li><a href="/">Home</a></li><li aria-current="page">Color Selection</li></ol></div></nav>
 <main id="main">
 <section class="hero" aria-label="Pick colors that look right in Colorado light.">
@@ -715,6 +765,30 @@ header.is-scrolled .brand-logo{width:180px!important}
   </div>
 </div></section>
 
+<section id="visualizer" aria-labelledby="viz-h" style="border-top:1px solid var(--line)"><div class="wrap">
+  <p class="kicker">Paint color visualizer</p>
+  <h2 id="viz-h">Try a color on your own wall or siding</h2>
+  <div class="prose">
+    <p>Take a photo of a room or the front of your house, tap a wall, and pick a color. The preview keeps the photo's shadows and texture, so you can judge depth and warmth on your own surfaces and not only on a chip or a drawing. It is free, runs in your browser and works on a phone.</p>
+  </div>
+  <div style="margin:18px 0 26px">
+    <div data-pv data-brand="Denver Paint Contractors" data-form="form[data-lead]" data-demo="/images/best-painters-in-denver-800.webp" style="--pv-accent:#b3241d"><noscript><p>The visualizer needs JavaScript. Text or send room photos to 720-208-5645 and we will suggest colors.</p></noscript></div>
+  </div>
+  <div class="prose">
+    <h3 style="margin-bottom:10px">How to get a useful preview in Denver light</h3>
+    <p>Sun at this altitude is strong, and an exterior color that looks rich on a screen often reads lighter once it covers a south or west wall. Try your first choice, then try the next shade deeper and compare the two. Photograph the house in open shade or under light cloud if you can, because hard sun and deep tree shadows make wall edges harder to pick up.</p>
+    <p>On brick bungalows and Denver Squares, keep the red brick in the frame. The painted parts, such as porch trim, eaves, dormers and siding additions, have to sit next to that brick all day, so judge them together. If your community has an HOA palette, start from the approved colors and use the preview to choose among them. The tool's swatches are general shades, not manufacturer color chips, so match the final choice by name and code.</p>
+    <h3 style="margin:18px 0 10px">What the preview cannot tell you</h3>
+    <ul style="margin:0 0 16px 20px;max-width:70ch;color:#364052">
+      <li>Screens shift color. Confirm with real samples on the wall before you commit.</li>
+      <li>Live camera mode is in beta and works best on one plain, evenly lit wall.</li>
+      <li>Exterior photos usually need more touch-up than interior ones, because of windows, downspouts, plants and shadows.</li>
+      <li>It cannot show how sheen, surface texture or repairs will look.</li>
+    </ul>
+    <p>Your photo stays on your device unless you choose to send it. "Send with my free estimate" attaches a before-and-after picture to the form below and notes the color you chose, so we can bring the matching samples or reply from your photos. Both estimate options, in person or from photos, are free. For exterior work, the <a href="/exterior-painting/">exterior painting page</a> covers prep, and our <a href="/hoa-paint-approval/">HOA color approval guide</a> covers the submittal.</p>
+  </div>
+</div></section>
+
 <section class="tint" aria-labelledby="sw-h"><div class="wrap">
   <p class="kicker">Real swatches</p>
   <h2 id="sw-h">Sixteen colors Denver homeowners keep choosing</h2>
@@ -753,7 +827,10 @@ header.is-scrolled .brand-logo{width:180px!important}
 <details><summary>Can I paint vinyl siding a dark color?</summary><div class="ans"><p>Only from a vinyl-safe collection. Dark colors absorb more heat and can warp vinyl panels. Sherwin-Williams and PPG both publish color collections formulated specifically for vinyl.</p></div></details>
 <details><summary>What sheen should I use where?</summary><div class="ans"><p>Flat on ceilings, matte or eggshell in living areas and bedrooms, satin in kitchens, baths and kids' rooms, and semi-gloss on trim, doors and cabinets. Higher sheens clean better but highlight surface flaws.</p></div></details>
 <details><summary>Do I need HOA approval for exterior colors?</summary><div class="ans"><p>Many Denver-area communities require it, including Highlands Ranch through the HRCA. Get your approved palette or submit your choices early, and we can match approved schemes and provide samples for the submission.</p></div></details>
-<details><summary>Are the colors shown on this page accurate?</summary><div class="ans"><p>Screen colors are approximations and monitors vary. Use them to narrow the direction, then look at a physical sample, ideally a large one on your own wall, before committing.</p></div></details></div></div></section><section style="padding:58px 0"><div class="wrap"><p class="kicker">More from Denver Paint Contractors</p><h2 style="font-size:1.9rem">Keep exploring</h2><div class="grid-3" style="margin-top:22px"><a class="card" href="/paint-brands/" style="text-decoration:none;display:block"><h3>Paint brands we use</h3><p>Sherwin-Williams, PPG and Behr</p></a><a class="card" href="/interior-painting/" style="text-decoration:none;display:block"><h3>Interior painting</h3><p>Where each sheen belongs</p></a><a class="card" href="/exterior-painting/" style="text-decoration:none;display:block"><h3>Exterior painting</h3><p>Colors that survive Colorado sun</p></a></div></div></section><section class="tint quote-form-sec" id="quote" aria-labelledby="quote-h">
+<details><summary>Are the colors shown on this page accurate?</summary><div class="ans"><p>Screen colors are approximations and monitors vary. Use them to narrow the direction, then look at a physical sample, ideally a large one on your own wall, before committing.</p></div></details>
+<details><summary>Is the paint visualizer free, and where does my photo go?</summary><div class="ans"><p>Yes, it is free. The photo is processed in your browser and stays on your device unless you choose to attach the preview to an estimate request.</p></div></details>
+<details><summary>How accurate are the colors in the visualizer?</summary><div class="ans"><p>Treat them as a direction. Screens and cameras shift color, and Colorado sun changes how a color reads, so confirm your choice with a real sample on your own wall.</p></div></details>
+<details><summary>Can I use the visualizer on the outside of my house?</summary><div class="ans"><p>Yes. Use a straight-on photo in even light. Exterior pictures usually need more touch-up around windows, brick, plants and shadows than a plain interior wall does.</p></div></details></div></div></section><section style="padding:58px 0"><div class="wrap"><p class="kicker">More from Denver Paint Contractors</p><h2 style="font-size:1.9rem">Keep exploring</h2><div class="grid-3" style="margin-top:22px"><a class="card" href="/paint-brands/" style="text-decoration:none;display:block"><h3>Paint brands we use</h3><p>Sherwin-Williams, PPG and Behr</p></a><a class="card" href="/interior-painting/" style="text-decoration:none;display:block"><h3>Interior painting</h3><p>Where each sheen belongs</p></a><a class="card" href="/exterior-painting/" style="text-decoration:none;display:block"><h3>Exterior painting</h3><p>Colors that survive Colorado sun</p></a></div></div></section><section class="tint quote-form-sec" id="quote" aria-labelledby="quote-h">
   <div class="wrap"><div class="split wide">
     <div>
       <p class="kicker">Free estimate</p>
@@ -821,7 +898,7 @@ header.is-scrolled .brand-logo{width:180px!important}
           <li><a href="/denver-painting-data/">Denver painting data</a></li>
           <li><a href="/how-to-hire-a-painter-denver/">Hiring a painter: checklist</a></li>
           <li><a href="/paint-brands/">Paint brands</a></li>
-          <li><a href="/color-selection/">Color selection</a></li>
+          <li><a href="/color-selection/">Color selection</a></li><li><a href="/color-selection/#visualizer">Paint color visualizer</a></li>
           <li><a href="/blog/">Painting guides</a></li>
           <li><a href="/warranty/">5-year warranty</a></li>
           <li><a href="/service-areas/">Service areas</a></li>
@@ -837,7 +914,7 @@ header.is-scrolled .brand-logo{width:180px!important}
           <a class="eml" data-u="cXVvdGU=" data-d="cGFpbnRlcmhvdGxpbmUuY29t" href="/contact/">Email us</a><br>
           Estimates 7 days a week
         </address>
-        <p style="margin-top:12px"><a href="https://www.painterhotline.com" rel="nofollow noopener">Painter Hotline</a> &middot; <a href="/contact/" data-estimate>Request an estimate</a></p>
+        <p style="margin-top:12px"><a href="https://painterhotline.com" rel="nofollow noopener">Painter Hotline</a> &middot; <a href="/contact/" data-estimate>Request an estimate</a></p>
       </div>
     </div>
     <div class="foot-bottom">
@@ -935,5 +1012,5 @@ header.is-scrolled .brand-logo{width:180px!important}
   set("bungalow");
 })();
 </script>
-<script src="/lead-source.js" defer></script><script id="brand-2026-js">(function(){var h=document.querySelector('header');if(!h)return;var t=0,f=function(){h.classList.toggle('is-scrolled',window.scrollY>90)};addEventListener('scroll',function(){if(!t){t=requestAnimationFrame(function(){t=0;f()})}},{passive:true});f()})();</script><script id="est-choice-js">document.addEventListener('change',function(e){var i=e.target;if(!i||i.name!=='estimate_type')return;var h=i.closest('.est-choice').querySelector('.ec-hint');var m={'In-person walkthrough':'We will call to set a time that works for you. The walkthrough is free and usually takes 20 to 40 minutes.','Photo or video estimate':'Add photos below: each side of the house or each room, plus close-ups of anything peeling, cracked or stained.','You recommend':'Tell us a little about the job and we will suggest the faster option. You can always switch.'};if(h)h.textContent=m[i.value]||''});</script></body>
+<script src="/paint-visualizer/pv.js" defer></script><script src="/lead-source.js" defer></script><script id="brand-2026-js">(function(){var h=document.querySelector('header');if(!h)return;var t=0,f=function(){h.classList.toggle('is-scrolled',window.scrollY>90)};addEventListener('scroll',function(){if(!t){t=requestAnimationFrame(function(){t=0;f()})}},{passive:true});f()})();</script><script id="est-choice-js">document.addEventListener('change',function(e){var i=e.target;if(!i||i.name!=='estimate_type')return;var h=i.closest('.est-choice').querySelector('.ec-hint');var m={'In-person walkthrough':'We will call to set a time that works for you. The walkthrough is free and usually takes 20 to 40 minutes.','Photo or video estimate':'Add photos below: each side of the house or each room, plus close-ups of anything peeling, cracked or stained.','You recommend':'Tell us a little about the job and we will suggest the faster option. You can always switch.'};if(h)h.textContent=m[i.value]||''});</script></body>
 </html>
